@@ -1,5 +1,5 @@
 # DASIC
-DASIC is a programming language built specifically for HTNN. It is the primary(only) way to automate tasks and create programs in the game. DASIC is an extension of [Jasic](https://github.com/munificent/jasic), which itself is a dialect of [BASIC](https://en.wikipedia.org/wiki/BASIC). While DASIC resembles BASIC, it is likely that programs written in BASIC will need modification in order to function with DASIC, due to differences in commands and syntax. Programs written in DASIC are written in plain text and stored in .jas files.
+DASIC is a programming language built specifically for HTNN. It is the primary(only) way to automate tasks and create programs within the game. DASIC is an extension of [Jasic](https://github.com/munificent/jasic), which itself is a dialect of [BASIC](https://en.wikipedia.org/wiki/BASIC). While DASIC resembles BASIC, it is likely that programs written in BASIC will need modification in order to function with DASIC, due to differences in commands and syntax. Programs written in DASIC are written in plain text and stored in .jas files.
 
 ## Variables
 Variables are somewhat simple to use in DASIC. You can create one by simply assigning a value to it. This is done in the format <code>varName = value</code>, where <code>varName</code> is the name of the variable and <code>value</code> is the initial value of the variable. Variable names are alphanumeric, but cannot start with a number. To reference a variable, simply use its name.
@@ -32,3 +32,15 @@ Operators compare or perform a mathematic operation on two values or variables. 
 * \- - Subtract one value from another. Only works for numbers.
 * \* - Multiply value from another. Only works for numbers.
 * \/ - Divide one value by another. Only works for numbers.
+
+## Things that aren't in DASIC
+* [For loops](https://en.wikipedia.org/wiki/For_loop) - When needed, for loops can be recreated using the following setup. If nested for loops are required, be sure to use different names for the label for each different simultaneous loop.<pre><code>I = 0
+    ITER = 10
+    loop:
+    ' do stuff
+    if I<ITER then loop
+</code></pre>
+* [While loops](https://en.wikipedia.org/wiki/While_loop) - When needed, while loops can be recreated using the following setup. If nested for loops are required, be sure to use different names for the label for each different simultaneous loop.<pre><code>loop:
+    ' do stuff
+    if <i>condition</i> then loop
+</code></pre>
