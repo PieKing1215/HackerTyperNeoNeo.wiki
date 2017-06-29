@@ -70,3 +70,36 @@ string2Number = 0+myString2 ' _will be -1_
 if string1Number # (0-1) then ' _do whatever (will occur)_
 if string2Number # (0-1) then ' _do whatever (will not occur)_
 </code></pre>
+### Passing arguments to subroutines and returning values
+ <pre><code>' make some numbers
+number1 = 6
+number2 = 2
+
+' set the arguments
+arg_num1 = number1
+arg_num2 = number2
+
+' call the subroutine
+sub minMax
+
+' print the result
+print "Min = " + ret_min
+print "Max = " + ret_max
+
+' skip over the subroutines so they aren't called on their own
+goto exit
+
+minMax: ' finds the minimum and maximum number
+  ' default return
+  ret_min = arg_num1
+  ret_max = arg_num2
+
+  if ret_min < ret_max then noSwap ' if the min and max are not reversed then don't swap them
+    ' if the min and max are reversed then swap them
+    ret_min = arg_num2
+    ret_max = arg_num1
+  noSwap: 
+return 
+
+exit:
+</code></pre>
