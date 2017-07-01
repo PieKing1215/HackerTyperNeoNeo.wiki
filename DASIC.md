@@ -108,6 +108,6 @@ exit:
 [Hello World!](http://www.thepierealm.coffeecup.com/hackerTyperNeoNeo/programs/hello.jas) (from Jasic)<br>
 [Mandelbrot](http://www.thepierealm.coffeecup.com/hackerTyperNeoNeo/programs/mandel.jas) (modified from Jasic)<br>
 [Hunt the Wumpus](http://www.thepierealm.coffeecup.com/hackerTyperNeoNeo/programs/wumpus.jas) (port of original)<br>
-[Undertale in Text!](http://www.thepierealm.coffeecup.com/hackerTyperNeoNeo/programs/utt.jas)<br>
+[Undertale in Text](http://www.thepierealm.coffeecup.com/hackerTyperNeoNeo/programs/utt.jas)<br>
 **Other:**<br>
 [Notepad++ Syntax Highlighting](http://thepierealm.coffeecup.com/hackerTyperNeoNeo/notepadPlusPlusLanguage.xml)<br>
