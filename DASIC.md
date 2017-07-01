@@ -2,7 +2,7 @@
 DASIC is a programming language built specifically for HTNN. It is the primary(only) way to automate tasks and create programs within the game. DASIC is an extension of [Jasic](https://github.com/munificent/jasic), which itself is a dialect of [BASIC](https://en.wikipedia.org/wiki/BASIC). While DASIC resembles BASIC, it is likely that programs written in BASIC will need modification in order to function with DASIC, due to differences in commands and syntax. Programs written in DASIC are written in plain text and stored in .jas files.
 
 ## Running a DASIC program
-Once you have written code in your text editor of choice (an ingame one is planned), make sure to save it as _something_.jas, so the game recognizes it. Place it anywhere in the game's /filesystem folder and use the run command to run it. If you want to force exit the program, press CTRL-T to terminate it.
+Once you have written code in your text editor of choice (or the ingame one), make sure to save it as _something_.jas, so the game recognizes it. Place it anywhere in the game's /filesystem folder and use the run command to run it. If you want to force exit the program, press CTRL-T to terminate it.
 
 ## Variables
 Variables are somewhat simple to use in DASIC. You can create one by simply assigning a value to it. This is done in the format <code>varName = value</code>, where <code>varName</code> is the name of the variable and <code>value</code> is the initial value of the variable. Variable names are alphanumeric, but cannot start with a number. To reference a variable, simply use its name.
@@ -103,3 +103,11 @@ return
 
 exit:
 </code></pre>
+## Downloads ##
+**Programs:**<br>
+[Hello World!](http://www.thepierealm.coffeecup.com/hackerTyperNeoNeo/programs/hello.jas) (from Jasic)<br>
+[Mandelbrot](http://www.thepierealm.coffeecup.com/hackerTyperNeoNeo/programs/mandel.jas) (modified from Jasic)<br>
+[Hunt the Wumpus](http://www.thepierealm.coffeecup.com/hackerTyperNeoNeo/programs/wumpus.jas) (port of original)<br>
+[Undertale in Text!](http://www.thepierealm.coffeecup.com/hackerTyperNeoNeo/programs/utt.jas)<br>
+**Other:**<br>
+[Notepad++ Syntax Highlighting](http://thepierealm.coffeecup.com/hackerTyperNeoNeo/notepadPlusPlusLanguage.xml)<br>
